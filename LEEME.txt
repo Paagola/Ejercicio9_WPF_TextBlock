@@ -1,0 +1,17 @@
+PRÁCTICA 9 - WPF TextBlock y Label - 2º DAM
+Requisitos: Windows, Visual Studio con Desarrollo de escritorio de .NET y SDK .NET 8.
+Extraer el ZIP y abrir Ejercicio9_WPF_TextBlock.sln. Compilar con Ctrl+Shift+B.
+Seleccionar cada proyecto con clic derecho > Establecer como proyecto de inicio; F5 para ejecutar.
+
+1: botón con tres TextBlock en XAML.
+2: misma interfaz construida en C# (MainWindow.xaml no contiene Grid).
+3: pulsar el botón, cerrar el primer mensaje y comprobar el segundo (bubbling).
+4: texto rojo, varias líneas de colores, negrita, margen 10, ventana 350 x 250.
+5: hiperenlace a Microsoft; requiere navegador y conexión para cargar la página.
+6: mismo hiperenlace con icono local original .ico integrado como Resource.
+7: dos proyectos. Ejecutar SinCapturar con Ctrl+F5 (sin depuración): al pulsar el botón se fuerza una excepción sin capturar y termina la aplicación. Con F5, el depurador puede detenerse antes. Ejecutar ConCaptura y pulsar: muestra un mensaje y permanece abierta.
+8: Span azul con Run rojo y Run verde en negrita, hiperenlace y Run morado en cursiva fuera del Span, según la captura del PDF.
+9: Label con Grid interno, imagen local, texto y botón debajo del texto.
+
+Se han elegido textos, URL y dimensiones no especificados libremente. Los iconos son originales y locales. No hay paquetes NuGet externos.
+Validación: XML, recursos, referencias y ZIP revisados estáticamente. Compilación y ejecución WPF pendientes de comprobar en Windows.

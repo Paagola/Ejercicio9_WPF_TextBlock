@@ -1,0 +1,10 @@
+<Window x:Class="Ejercicio8.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Ejercicio8" Height="190" Width="450" >
+    <Grid>
+        <TextBlock Margin="20" TextWrapping="Wrap" VerticalAlignment="Center">
+            <Span Foreground="Blue" FontSize="18"><Run Text="Este es un " /><Run Text="ejemplo" Foreground="Red" /><Run Text=" de cómo " /><Run Text="Span" Foreground="Green" FontWeight="Bold" /><Run Text=" permite incluir diferentes elementos, como un " /><Hyperlink NavigateUri="https://www.microsoft.com/" RequestNavigate="AbrirEnlace">enlace</Hyperlink><Run Text="." /></Span><LineBreak /><Run Text="Run" Foreground="Purple" FontStyle="Italic" FontSize="15" /><Run Text=" solo aplica estilos a su propio texto." FontSize="15" />
+        </TextBlock>
+    </Grid>
+</Window>
